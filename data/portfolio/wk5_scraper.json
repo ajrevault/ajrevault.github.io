@@ -1,0 +1,55 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/ajrevault/ajrevault.github.io/refs/heads/main/data/portfolio/wk5_scraper.csv"
+  },
+  "mark": "bar",
+  "width": 250,
+  "height": 300,
+  "title": {
+    "text": "Share of film genres per decade",
+    "subtitle": "Dramatic expansion of drama at the expense of comedy, action, and musical. Source: Wikipedia.",
+    "subtitleFontStyle": "italic",
+    "subtitleFontSize": 10,
+    "anchor": "start",
+    "color": "black"
+  },
+  "encoding": {
+    "y": {
+      "field": "decade_share",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domainMax": 1}
+    },
+    "x": {"field": "decades", "title": null, "type": "ordinal"},
+    "color": {
+      "field": "genre_clean",
+      "type": "ordinal",
+      "legend": {"orient": "right"},
+      "scale": {
+        "domain": [
+          "comedy",
+          "action",
+          "thriller",
+          "musical",
+          "LGBTQ-related drama",
+          "LGBTQ-related comedy",
+          "romance",
+          "mystery",
+          "drama",
+          "science fiction",
+          "horror",
+          "fantasy",
+          "sports",
+          "biographical",
+          "adventure",
+          "supernatural",
+          "Other"
+        ],
+        "scheme": "tableau20"
+      },
+      "title": "Film genres:"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,101 @@
+company,year,n_trackers,months_covered
+Google,2017,16,8
+Google,2018,16,12
+Google,2019,18,12
+Google,2020,19,12
+Google,2021,19,12
+Google,2022,20,12
+Google,2023,20,12
+Google,2024,24,12
+Google,2025,23,12
+Google,2026,25,11
+Microsoft,2017,12,8
+Microsoft,2018,14,12
+Microsoft,2019,18,12
+Microsoft,2020,17,12
+Microsoft,2021,17,12
+Microsoft,2022,18,12
+Microsoft,2023,18,12
+Microsoft,2024,19,12
+Microsoft,2025,19,12
+Microsoft,2026,19,11
+Amazon,2017,7,8
+Amazon,2018,13,12
+Amazon,2019,13,12
+Amazon,2020,15,12
+Amazon,2021,12,12
+Amazon,2022,11,12
+Amazon,2023,11,12
+Amazon,2024,10,12
+Amazon,2025,12,12
+Amazon,2026,12,11
+Adobe,2017,4,8
+Adobe,2018,5,12
+Adobe,2019,5,12
+Adobe,2020,6,12
+Adobe,2021,7,12
+Adobe,2022,6,12
+Adobe,2023,6,12
+Adobe,2024,6,12
+Adobe,2025,7,12
+Adobe,2026,9,11
+HubSpot,2017,1,8
+HubSpot,2018,1,12
+HubSpot,2019,2,12
+HubSpot,2020,2,12
+HubSpot,2021,2,12
+HubSpot,2022,2,12
+HubSpot,2023,2,12
+HubSpot,2024,6,12
+HubSpot,2025,6,12
+HubSpot,2026,6,11
+Salesforce,2017,4,8
+Salesforce,2018,6,12
+Salesforce,2019,6,12
+Salesforce,2020,6,12
+Salesforce,2021,6,12
+Salesforce,2022,6,12
+Salesforce,2023,6,12
+Salesforce,2024,6,12
+Salesforce,2025,6,12
+Salesforce,2026,6,11
+Oracle,2017,5,8
+Oracle,2018,8,12
+Oracle,2019,9,12
+Oracle,2020,9,12
+Oracle,2021,9,12
+Oracle,2022,9,12
+Oracle,2023,9,12
+Oracle,2024,9,12
+Oracle,2025,7,12
+Oracle,2026,5,11
+ByteDance Inc,2017,0,8
+ByteDance Inc,2018,0,12
+ByteDance Inc,2019,0,12
+ByteDance Inc,2020,0,12
+ByteDance Inc,2021,0,12
+ByteDance Inc,2022,1,12
+ByteDance Inc,2023,2,12
+ByteDance Inc,2024,3,12
+ByteDance Inc,2025,3,12
+ByteDance Inc,2026,4,11
+"Mediavine, Inc",2017,0,8
+"Mediavine, Inc",2018,0,12
+"Mediavine, Inc",2019,0,12
+"Mediavine, Inc",2020,0,12
+"Mediavine, Inc",2021,0,12
+"Mediavine, Inc",2022,0,12
+"Mediavine, Inc",2023,1,12
+"Mediavine, Inc",2024,1,12
+"Mediavine, Inc",2025,1,12
+"Mediavine, Inc",2026,4,11
+Megafon,2017,3,8
+Megafon,2018,5,12
+Megafon,2019,7,12
+Megafon,2020,6,12
+Megafon,2021,5,12
+Megafon,2022,4,12
+Megafon,2023,4,12
+Megafon,2024,4,12
+Megafon,2025,4,12
+Megafon,2026,4,11
