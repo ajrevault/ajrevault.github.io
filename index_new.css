@@ -139,3 +139,19 @@ figure {
   background: #ecfdf5;
   text-decoration: none;
 }
+
+/* the week selector in the portfolio dropdown menu */
+#weekSelect {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  max-width: 100%;
+}
+
+/* stop headings landing right at the top edge after a jump */
+.chart-description h2 {
+  scroll-margin-top: 20px;
+}

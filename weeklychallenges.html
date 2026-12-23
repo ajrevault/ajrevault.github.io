@@ -32,13 +32,6 @@
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 
-    <style>
-        /* CSS styles can be defined here, or in a separate CSS file */
-        #chartGrid {
-            display: flex;
-        }
-        
-    </style>
 </head>
 
 <body> 
@@ -59,8 +52,11 @@
         </div>
     </div>
     </nav>
-    <h3 class="small"> <!-- We have added a class to the header called "small" which we can use to style it in the CSS -->
-        This is placeholder text.  
+    <h3 class="small">
+    <label for="weekSelect">Jump to: </label>
+    <select id="weekSelect">
+        <option value="">Select a week...</option>
+    </select>
     </h3>
 
     <!-- We're organising the page into sections, with each section containing a chart, title and a description -->
@@ -81,6 +77,7 @@
 
     </section>
 
+    <section>
         <div class="chart-description">
             <h2>Week 2: Building. Create your own visualization.</h2>
             <h3>Chart 1: Harmonised Index of Consumer Prices in the UK</h3>
@@ -94,7 +91,6 @@
         <figure id="Location3"></figure>
         <figure id="Location4"></figure>
         </div>
-
     </section>
 
     <section>
@@ -203,7 +199,33 @@
         let figure_10_spec = 'data/portfolio/wk5_BLSapi.json';
         vegaEmbed('#Location10', figure_10_spec)
 
+        // Build the "jump to" dropdown from every <h2> in a chart description
+        let weekSelect = document.getElementById("weekSelect");
+        let headings = document.querySelectorAll(".chart-description h2");
+
+        for (let i = 0; i < headings.length; i++) {
+    // give each heading an id so we can link to it (only if it doesn't have one)
+            if (!headings[i].id) {
+            headings[i].id = "section-" + (i + 1);
+            }
+
+    // add an option to the dropdown with the heading's text
+        let option = document.createElement("option");
+        option.value = headings[i].id;
+        option.textContent = headings[i].textContent;
+        weekSelect.appendChild(option);
+        }
+
+// when a week is chosen, scroll to it
+        weekSelect.addEventListener("change", function () {
+            if (weekSelect.value) {
+            document.getElementById(weekSelect.value).scrollIntoView({behavior: "smooth"});
+            weekSelect.value = "";   // reset the menu to "Select a week..."
+            }
+        });
     </script>
+
+    
 
 </body>
     
