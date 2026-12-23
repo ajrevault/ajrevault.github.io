@@ -126,3 +126,16 @@ figure {
 .dropdown:focus-within .dropdown-menu {
   display: block;
 }
+
+/* button styling */
+
+.button {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid #065f46;
+  border-radius: 8px;
+}
+.button:hover {
+  background: #ecfdf5;
+  text-decoration: none;
+}
