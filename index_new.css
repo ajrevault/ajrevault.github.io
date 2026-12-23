@@ -1,0 +1,85 @@
+/* Base styling for the portfolio and dashboard pages */
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  background-color: #fff;
+  margin: 0 auto;
+  max-width: 1100px;            /* CHANGED: was 800px */
+  padding: 60px 20px 80px;      /* CHANGED: side padding and room to scroll at the bottom */
+  box-sizing: border-box;       /* NEW: padding stays inside the max-width */
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #333;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.big {
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 1.75em;
+}
+
+.small {
+  font-size: 1.25em;
+}
+
+/* Paragraph */
+p {
+  margin-bottom: 1em;
+  font-weight: 300;
+}
+
+section {
+  margin-bottom: 3em;           /* CHANGED: a little more space between sections */
+}
+
+/* NEW: section descriptions in a softer grey */
+.chart-description h2 {
+  margin-bottom: 4px;
+}
+.chart-description p {
+  color: #6b7280;
+}
+
+/* Links */
+a {
+  color: #065f46;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Charts in a row */
+.chart-row {
+  display: flex;
+  gap: 16px;                    /* CHANGED: matches the dashboard */
+  flex-wrap: wrap;
+}
+
+/* NEW: charts and images as cards, like the dashboard */
+figure {
+  margin: 0;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
