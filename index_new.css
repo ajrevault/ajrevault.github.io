@@ -83,3 +83,46 @@ figure {
   overflow: hidden;
   min-width: 0;
 }
+
+/* Top navigation with a hover dropdown */
+.topnav {
+  margin-top: 0;
+  margin-bottom: 1em;
+  font-weight: 300;
+}
+
+.dropdown {
+  position: relative;          /* the menu is positioned relative to this */
+  display: inline-block;
+}
+
+.dropdown-menu {
+  display: none;               /* hidden until hover */
+  position: absolute;
+  top: 100%;                   /* directly below the link, with no gap */
+  left: 0;
+  min-width: 260px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 4px 0;
+  z-index: 10;                 /* sits above the charts */
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 8px 16px;
+  white-space: nowrap;
+}
+
+.dropdown-menu a:hover {
+  background: #f3f4f6;
+  text-decoration: none;
+}
+
+/* show the menu on hover, or when the link is focused (keyboard and tap) */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
