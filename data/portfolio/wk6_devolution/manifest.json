@@ -1,0 +1,32 @@
+[
+  {
+    "file": "housing_affordability_ratio_residence_based.json",
+    "title": "Housing affordability ratio (residence-based)",
+    "unit": "%"
+  },
+  {
+    "file": "employment_rate_great_britain.json",
+    "title": "Employment rate (Great Britain)",
+    "unit": "%"
+  },
+  {
+    "file": "median_age.json",
+    "title": "Median age",
+    "unit": "Years"
+  },
+  {
+    "file": "gross_median_weekly_pay.json",
+    "title": "Gross median weekly pay",
+    "unit": "\u00a3"
+  },
+  {
+    "file": "job_density.json",
+    "title": "Job density",
+    "unit": "Number of jobs per resident aged 16 to 64"
+  },
+  {
+    "file": "motor_vehicle_flow.json",
+    "title": "Motor vehicle flow",
+    "unit": "Annual average daily flow"
+  }
+]
