@@ -12,11 +12,19 @@
 
     <link rel="stylesheet" type="text/css" href="index.css">
     <style>
-        /* 3x2 grid for the charts (placed after the course CSS so it takes priority) */
-        #charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-        .chart { margin: 0; }
-        .controls { margin: 12px 0; }
+    /* this page needs more room than the 800px set in dashboard_styles.css */
+    body { max-width: 1200px; padding: 60px 20px 80px; box-sizing: border-box; }
+
+    /* 3x2 grid for the charts */
+    #charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .chart { margin: 0; min-width: 0; overflow: hidden; }
+    .controls { margin: 12px 0; }
+
+    /* on narrower screens, drop to 2 and then 1 column so nothing overflows */
+    @media (max-width: 1000px) { #charts { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 650px)  { #charts { grid-template-columns: 1fr; } }
     </style>
+    
 </head>
 
 <body>
@@ -74,7 +82,7 @@
                             "scale": {"domain": [{"year": 1991, "month": 1, "date": 1}, {"year": 2025, "month": 12, "date": 31}]},
                             "axis": {"grid": false, "format": "%Y", "tickCount": 6}
                         },
-                        "y": {"field": "value", "type": "quantitative", "scale": {"zero": false}, "title": ""},
+                        "y": {"field": "value", "type": "quantitative", "scale": {"zero": false, "nice": true, "padding": 10}, "title": ""},
                         "color": {
                             "field": "area", "type": "nominal", "title": null,
                             // fixed colours, so each area keeps its colour in every chart (and when filtered)
@@ -101,8 +109,8 @@
         //    file  = the file name your Colab notebook printed (e.g. "data/xxxx.json" -> "xxxx.json")
         //    title = chart title, unit = y-axis label (check the "unit" field in your data)
         let series = [
-            {file: "housing_affordability_ratio.json", title: "Housing affordability ratio (residence-based)", unit: "Ratio"},
-            {file: "employment_rate.json",             title: "Employment rate",             unit: "%"},
+            {file: "housing_affordability_ratio_residence_based.json", title: "Housing affordability ratio (residence-based)", unit: "Ratio"},
+            {file: "employment_rate_great_britain.json",  title: "Employment rate",             unit: "%"},
             {file: "median_age.json",                  title: "Median age",                  unit: "Years"},
             {file: "gross_median_weekly_pay.json",     title: "Gross median weekly pay",     unit: "£"},
             {file: "job_density.json",                 title: "Job density",                 unit: "Jobs per working-age resident"},
