@@ -24,7 +24,7 @@
     @media (max-width: 1000px) { #charts { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 650px)  { #charts { grid-template-columns: 1fr; } }
     </style>
-    
+
 </head>
 
 <body>
@@ -79,7 +79,7 @@
                         "x": {
                             "field": "period", "type": "temporal", "title": null,
                             // the same x-axis for every chart: 1991 to 2025
-                            "scale": {"domain": [{"year": 1991, "month": 1, "date": 1}, {"year": 2025, "month": 12, "date": 31}]},
+                            "scale": {"domain": [{"year": 2000, "month": 1, "date": 1}, {"year": 2025, "month": 12, "date": 31}]},
                             "axis": {"grid": false, "format": "%Y", "tickCount": 6}
                         },
                         "y": {"field": "value", "type": "quantitative", "scale": {"zero": false, "nice": true, "padding": 10}, "title": ""},
