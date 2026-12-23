@@ -68,7 +68,7 @@
             "data": {"url": ""},                              // filled in by the loop (flat list, so no "format" line)
             "transform": [
                 // make a short-hand area name, used for the legend, colours and tooltip
-                {"calculate": "datum.areanm == 'Bristol, City of' ? 'Bristol' : datum.areanm == 'Bath and North East Somerset' ? 'BANES' : datum.areanm == 'South Gloucestershire' ? 'S Glos' : 'N Somerset'", "as": "area"}
+                {"calculate": "datum.areanm == 'Bristol, City of' ? 'Bristol' : datum.areanm == 'Bath and North East Somerset' ? 'BA & NE Somerset' : datum.areanm == 'South Gloucestershire' ? 'S Glou' : 'N Somerset'", "as": "area"}
             ],
             "width": 280,
             "height": 180,
@@ -86,7 +86,7 @@
                         "color": {
                             "field": "area", "type": "nominal", "title": null,
                             // fixed colours, so each area keeps its colour in every chart (and when filtered)
-                            "scale": {"domain": ["Bristol", "BANES", "S Glos", "N Somerset"],
+                            "scale": {"domain": ["Bristol", "BA & NE Somerset", "S Glou", "N Somerset"],
                                       "range": ["#58b3c7", "#86d0bb", "#e0a458", "#9b6bb0"]},
                             "legend": {"orient": "bottom"}
                         },
