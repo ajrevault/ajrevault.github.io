@@ -69,11 +69,11 @@ img {
 /* Charts in a row */
 .chart-row {
   display: flex;
-  gap: 16px;                    /* CHANGED: matches the dashboard */
+  gap: 16px;                   
   flex-wrap: wrap;
 }
 
-/* NEW: charts and images as cards, like the dashboard */
+/* Charts and images as cards */
 figure {
   margin: 0;
   background: #fff;
