@@ -150,6 +150,21 @@ figure {
   font-size: 14px;
   max-width: 100%;
 }
+/* the week selector stays at the top while you scroll */
+.jump-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;                         /* above the charts, below the nav dropdown (10) */
+  background: #fff;                   /* so charts don't show through behind it */
+  padding: 10px 0;
+  margin-bottom: 1em;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* when you jump to a week, don't hide its heading under the bar */
+.chart-description h2 {
+  scroll-margin-top: 70px;            /* replaces the 20px set earlier */
+}
 
 /* stop headings landing right at the top edge after a jump */
 .chart-description h2 {
