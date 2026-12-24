@@ -36,8 +36,8 @@
       "mark": {"type": "line", "point": false}
     }
   ],
-  "width": 300,
-  "height": 300,
+  "width": 280,
+  "height": 280,
   "encoding": {
     "x": {
       "field": "year",
@@ -70,7 +70,7 @@
       "type": "nominal",
       "title": "Activity",
       "scale": {
-        "domain": ["Socializing and communicating", "Housework"],
+        "domain": ["Socializing & communicating", "Housework"],
         "range": ["#6B8267", "#e4572e"]
       },
       "legend": {"titlePadding": 8, "titleFont": "Source Sans 3"}

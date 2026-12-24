@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html> 
+    <!-- HTML is heirarchial: tags like this define elements on the page. 
+    Each tag does something different. For example:
+        - The <html> tag defines the whole document.
+        - The <h1> tag defines a large heading
+        - The <p> tag defines a paragraph
+        - Tags appear as an opening <div> and closing </div> pair
+    -->
+
+<head>    
+    <!-- The head tag links to resources our page needs and defines information about it. Tags in the <head> aren't displayed on the page. -->
+
+    <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
+    <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
+    <link rel="stylesheet" type="text/css" href="index_new.css">
+    <title>My Portfolio</title> <!-- The title displayed in the browser tab, not on the page itself -->
+
+    <!-- This is a link to the vega-lite packages which we're using to make graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+</head>
+
+<body> 
+<!-- The body tag contains the elements that visitors to our page will see. -->
+    <h1 class="big" style="margin-bottom: 0px;"> <!-- We have added a class to the header called "big" which we can use to style it in the CSS -->
+        <!-- This is a header, it is the largest text on the page -->
+        Anne-Julie Revault
+    </h1>
+    <nav class="topnav">
+    <a href="https://ajrevault.github.io/">Anne-Julie Revault</a> |
+    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">LinkedIn</a> |
+    <a href="https://github.com/ajrevault">GitHub</a> |
+    <div class="dropdown">
+        <a href="weeklychallenges.html" class="dropdown-toggle">PP434 Automated Data Visualisation for Policymaking &#9662;</a>
+        <div class="dropdown-menu">
+            <a href="weeklychallenges.html">Weekly challenges</a>
+            <a href="DevolutionDashboard.html">WECA Devolution Dashboard</a>
+            <a href="project.html">Project</a>
+        </div>
+    </div>
+    </nav>
+    <h3 class="small"> <!-- We have added a class to the header called "small" which we can use to style it in the CSS -->
+        This page will host academic and private projects. 
+        
+        
+    </h3>
+
+      <section>
+        <div class="chart-description">
+            <h2>Project 1: PP434 Porfolio</h2>
+            <p>
+                <a href="weeklychallenges.html" class="button">Portfolio</a>
+            </p>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Charts and diagrams of various types developed throughout the class. Portfolio skills include:</p>
+                <ul>
+                    <li> Building a website</li>
+                    <li> Embedding a live visualisation in a website </li>
+                    <li> Hosting data in the cloud </li>
+                    <li>Editing and cleaning data</li>
+                    <li> API-driven charts</li>
+                    <li> Loops and APIs </li>
+                    <li>Scrapers</li> 
+                    <li>Critical commentary on data</li>
+                    <li> Advanced analytics </li>
+                    <li>Interactivity</li>
+                    <li>LLMs</li> 
+                </ul> 
+        </div>
+    </section>
+
+    <section>
+        <div class="chart-description">
+            <h2>Project 2: PP434 Individual Project </h2>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Data science project on subject to be determined.
+            </p>
+        </div>
+    </section>
+</body>
+
+    
+</html>
