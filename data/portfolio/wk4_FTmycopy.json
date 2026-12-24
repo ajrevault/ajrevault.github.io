@@ -28,8 +28,8 @@
     "color": "#403d3b",
     "offset": 20
   },
-"width": "400",
-"height": "200",
+"width": 400,
+"height": 200,
   "layer": [
     {"mark": {"type": "line", "opacity": 1}},
     {
