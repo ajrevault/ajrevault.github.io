@@ -173,7 +173,7 @@
         </div>
     </section>
 
-        <section>
+    <section>
         <div class="chart-description">
             <h2>Week 7: Maps</h2>
             <h3>Base Maps and Chloropleths</h3>
@@ -184,6 +184,20 @@
         <div class="chart-row" style="display: flex; gap: 20px;">
             <figure id="Location12"></figure>
             <figure id="Location13"></figure>
+        </div>
+    </section>
+
+    <section>
+        <div class="chart-description">
+            <h2>Week 8: Big Data</h2>
+            <h3>Extracting a story from millions of prices</h3>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Working on building maps.
+            </p>
+        </div>
+        <div class="chart-row" style="display: flex; gap: 20px;">
+            <figure id="Location14"></figure>
+            <figure id="Location15"></figure>
         </div>
     </section>
 
@@ -236,6 +250,12 @@
 
         let figure_13_spec = 'data/portfolio/wk7_maps/wk7_map2.json';
         vegaEmbed('#Location13', figure_13_spec)
+
+        let figure_14_spec = 'data/portfolio/wk8_chart1.json';
+        vegaEmbed('#Location14', figure_14_spec)
+
+        let figure_15_spec = 'data/portfolio/wk8_chart2.json';
+        vegaEmbed('#Location15', figure_15_spec)
 
         // Build the "jump to" dropdown from every <h2> in a chart description
         let weekSelect = document.getElementById("weekSelect");
