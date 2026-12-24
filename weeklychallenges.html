@@ -181,6 +181,10 @@
                 Working on building maps.
             </p>
         </div>
+        <div class="chart-row" style="display: flex; gap: 20px;">
+            <figure id="Location12"></figure>
+            <figure id="Location13"></figure>
+        </div>
     </section>
 
     <!-- This is a script, it's a way to run JavaScript code on the page -->
@@ -226,6 +230,12 @@
 
         let figure_11_spec = 'data/portfolio/wk5_scraper.json';
         vegaEmbed('#Location11', figure_11_spec)
+
+        let figure_12_spec = 'data/portfolio/wk7_maps/wk7_map1.json';
+        vegaEmbed('#Location12', figure_12_spec)
+
+        let figure_13_spec = 'data/portfolio/wk7_maps/wk7_map2.json';
+        vegaEmbed('#Location13', figure_13_spec)
 
         // Build the "jump to" dropdown from every <h2> in a chart description
         let weekSelect = document.getElementById("weekSelect");
