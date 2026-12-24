@@ -138,24 +138,49 @@
         <div class="chart-row" style="display: flex; gap: 5px;">
             <figure id="Location9"></figure>
         </div>
-
     </section>
 
     <section>
         <div class="chart-description">
             <h2>Week 5: Accessing Data</h2>
             <h3>APIs and Scrapers</h3>
+            <h4>API Task</h4>
             <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
                 The America Time Use survey uses data from the U.S. Bureau of Labor website via an API with a registered API key. The base URL is https://api.bls.gov/publicAPI/v2/timeseries/data/, and key elements needed included the series id, start date, end date, and registered API key (to access more than 3 years at a time). The data returned is JSON with 6 keys. 
-                I pulled two time series with series ids TUU10101AA01013951 and TUU10101AA01000865. The URL for the first series would thus be: https://api.bls.gov/publicAPI/v2/timeseries/data/TUU10101AA01013951?startyear=2006&endyear=2025&registrationkey={MY_KEY}. There is no data recorded in 2020 due to survey difficulties during the COVID pandemic.
+                I pulled two time series with series ids TUU10101AA01013951 and TUU10101AA01000865. The URL for the first series would thus be: https://api.bls.gov/publicAPI/v2/timeseries/data/TUU10101AA01013951?startyear=2006&endyear=2025&registrationkey={MY_KEY}. There is no data recorded in 2020 due to survey difficulties during the COVID pandemic. 
+            </p>
+            <h4>Scraper Task</h4>
+            <p>
+                I scraped data from Wikipedia on movies by movie genre by decade to examine how the prevalence of movies in different genres evolved over time. The main issue I encountered was that data was nested in different pages depending on genre and decade, and I had to loop over decades and determine how Wikipedia defined "categories" and "subcategories" to get the right data.
+                The Python code to scrape these pages and generate the resulting CSV output is available <a href="https://colab.research.google.com/drive/100e7FHdpoOn2u1vE_7w4sSr7gHrdPfRO?usp=sharing">here</a>.
             </p>
         </div>
 
         <!-- This element will contain our vega-lite chart -->
         <div class="chart-row" style="display: flex; gap: 20px;">
             <figure id="Location10"></figure>
+            <figure id="Location11"></figure>
         </div>
+    </section>
 
+    <section>
+        <div class="chart-description">
+            <h2>Week 6: Loops</h2>
+            <h3>Build a UK Devolution Dashboard</h3>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                I built a devolution dashboard focusing on the West of England Combined Authority, available <a href="DevolutionDashboard.html">here</a>.
+            </p>
+        </div>
+    </section>
+
+        <section>
+        <div class="chart-description">
+            <h2>Week 7: Maps</h2>
+            <h3>Base Maps and Chloropleths</h3>
+            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
+                Working on building maps.
+            </p>
+        </div>
     </section>
 
     <!-- This is a script, it's a way to run JavaScript code on the page -->
@@ -198,6 +223,9 @@
 
         let figure_10_spec = 'data/portfolio/wk5_BLSapi.json';
         vegaEmbed('#Location10', figure_10_spec)
+
+        let figure_11_spec = 'data/portfolio/wk5_scraper.json';
+        vegaEmbed('#Location11', figure_11_spec)
 
         // Build the "jump to" dropdown from every <h2> in a chart description
         let weekSelect = document.getElementById("weekSelect");
