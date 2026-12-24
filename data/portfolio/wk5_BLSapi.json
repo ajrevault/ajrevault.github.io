@@ -1,10 +1,11 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": ["More time is spent socializing than doing houseworl for the first time since COVID"],
+    "text": ["More time is spent socializing than doing housework for the first time since COVID"],
     "font": "Source Sans 3",
     "subtitle": ["Source: American Time Use Survey, U.S. Bureau of Labor Statistics"],
     "subtitleFont": "Source Sans 3",
+    "anchor": "start",
     "offset": 15
   },
   "layer": [
