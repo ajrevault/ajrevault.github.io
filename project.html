@@ -51,37 +51,41 @@
 
       <section>
         <div class="chart-description">
-            <h2>Project 1: PP434 Porfolio</h2>
-            <p>
-                <a href="weeklychallenges.html" class="button">Portfolio</a>
-            </p>
+            <h2>PP434 Project: Online advertising and ad dependence in Big Tech</h2>
+            <h2>Week 9: Interactive charts</h2>
+            <h3>Two types of interactivity </h3>
             <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Charts and diagrams of various types developed throughout the class. Portfolio skills include:</p>
-                <ul>
-                    <li> Building a website</li>
-                    <li> Embedding a live visualisation in a website </li>
-                    <li> Hosting data in the cloud </li>
-                    <li>Editing and cleaning data</li>
-                    <li> API-driven charts</li>
-                    <li> Loops and APIs </li>
-                    <li>Scrapers</li> 
-                    <li>Critical commentary on data</li>
-                    <li> Advanced analytics </li>
-                    <li>Interactivity</li>
-                    <li>LLMs</li> 
-                </ul> 
+                Working on building maps.
+            </p>
+        </div>
+        <div class="chart-row" style="display: flex; gap: 20px; margin-bottom: 40px;">
+            <figure id="Location1"></figure>
+        </div>
+        <div class="chart-row" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+        <div class="chart-text" style="flex: 1 1 350px; min-width: 0;">
+            <h4>GDPR fines</h4>
+            <p>
+                I scraped data from Wikipedia on movies by movie genre by decade to examine how the prevalence of movies in different genres evolved over time. The main issue I encountered was that data was nested in different pages depending on genre and decade, and I had to loop over decades and determine how Wikipedia defined "categories" and "subcategories" to get the right data.
+                The Python code to scrape these pages and generate the resulting CSV output is available <a href="https://colab.research.google.com/drive/100e7FHdpoOn2u1vE_7w4sSr7gHrdPfRO?usp=sharing">here</a>.
+            </p>
+        </div>
+        <figure id="Location2" style="flex: 1 1 450px; min-width: 0; margin: 0; overflow-x: auto;"></figure>
         </div>
     </section>
 
-    <section>
-        <div class="chart-description">
-            <h2>Project 2: PP434 Individual Project </h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Data science project on subject to be determined.
-            </p>
-        </div>
-    </section>
+<script>
+        // This is a comment in JavaScript - it's a different language to HTML and CSS
+        // test comment with command slash
+
+        let figure_16_spec = 'data/project/chart1_adshare.json';
+        vegaEmbed('#Location1', figure_16_spec)
+
+        let figure_17_spec = 'data/portfolio/wk9_gdpr.json';
+        vegaEmbed('#Location2', figure_17_spec)
+</script>
+
+
 </body>
 
-    
+
 </html>
