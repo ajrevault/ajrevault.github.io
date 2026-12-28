@@ -216,24 +216,32 @@
         </div>
     </section>
 
-        <section>
+    <section>
         <div class="chart-description">
             <h2>Week 10: Advanced Analysis and Machine Learning</h2>
             <h3>Two example charts </h3>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Working on building maps.
+        </div>
+    <!-- Row 1: text on the left, feature importance on the right -->
+    <div class="chart-row" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+        <div class="chart-text" style="flex: 1 1 300px;">
+            <p>
+                Working on building charts.
             </p>
         </div>
-        <div class="chart-row" style="display: flex; gap: 5px;">
-            <figure id="Location18">
-                <img src="data/portfolio/wk10_model_performance.png" alt="Performance measures per model" width="500">
-            </figure>
 
-                <figure id="Location19">
-                <img src="data/portfolio/wk10_feature_importance.png" alt="Feature importance for the random forest and decision tree" width="500">
-            </figure>
-            
-        </div>
+        <figure id="Location19" style="flex: 1 1 400px; margin: 0;">
+            <img src="data/portfolio/wk10_feature_importance.png"
+                 alt="Feature importance for the random forest and decision tree"
+                 style="width: 100%; height: auto;">
+        </figure>
+    </div>
+
+    <!-- Row 2: the wider chart gets the full width underneath -->
+    <figure id="Location18" style="margin: 20px 0 0;">
+        <img src="data/portfolio/wk10_model_performance.png"
+             alt="Performance measures per model"
+             style="width: 100%; max-width: 1000px; height: auto;">
+    </figure>
     </section>
 
     <!-- This is a script, it's a way to run JavaScript code on the page -->
