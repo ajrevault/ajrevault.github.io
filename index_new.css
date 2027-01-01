@@ -85,7 +85,6 @@ img {
   display: flex;
   gap: 16px;                   
   flex-wrap: wrap;
-  width: fit-content;
 }
 
 /* Charts and images as cards */
